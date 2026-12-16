@@ -326,7 +326,7 @@ PackumentVersion = {
   "author": {
     "name": "Nikhil Marathe"
   },
-  "deprecated": "Please upgrade to version 7 or higher.  Older versions may use Math.random() in certain circumstances, which is known to be problematic.  See https://v8.dev/blog/math-random for details.",
+  "deprecated": "uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).",
   "description": "Simple libuuid bindings to allow UUIDs to be generated from JS.",
   "directories": {},
   "dist": {
@@ -387,7 +387,7 @@ PackumentVersion = {
       "name": "Christoph Tavan"
     }
   ],
-  "deprecated": "Please upgrade to version 7 or higher.  Older versions may use Math.random() in certain circumstances, which is known to be problematic.  See https://v8.dev/blog/math-random for details.",
+  "deprecated": "uuid@10 and below is no longer supported.  For ESM codebases, update to uuid@latest.  For CommonJS codebases, use uuid@11 (but be aware this version will likely be deprecated in 2028).",
   "description": "Rigorous implementation of RFC4122 (v1 and v4) UUIDs.",
   "devDependencies": {
     "mocha": "1.8.0"
