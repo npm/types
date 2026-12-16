@@ -52,10 +52,10 @@
     "distPaths": [
       "types/"
     ],
-    "latestCiVersion": 18,
     "windowsCI": false,
     "macCI": false,
-    "publish": true
+    "publish": true,
+    "ciVersions": "latest"
   },
   "type": "module",
   "tap": {
